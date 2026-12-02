@@ -574,6 +574,31 @@
       "month": "2026-11",
       "type": "Paper",
       "kg": 0.01114286
+    },
+    {
+      "month": "2026-12",
+      "type": "Glass",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Cardboard",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Tin",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Plastic",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Paper",
+      "kg": 0.0
     }
   ],
   "recorded": [
@@ -1151,6 +1176,31 @@
       "month": "2026-11",
       "type": "Paper",
       "kg": 0.117
+    },
+    {
+      "month": "2026-12",
+      "type": "Glass",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Cardboard",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Tin",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Plastic",
+      "kg": 0.0
+    },
+    {
+      "month": "2026-12",
+      "type": "Paper",
+      "kg": 0.0
     }
   ]
 }

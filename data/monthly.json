@@ -22,7 +22,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "groups": [
     "Residual waste",
@@ -479,7 +480,7 @@
     {
       "month": "2026-11",
       "group": "Food waste",
-      "kg": 4.609
+      "kg": 5.11922222
     },
     {
       "month": "2026-11",
@@ -490,6 +491,26 @@
       "month": "2026-11",
       "group": "Soft plastics",
       "kg": 0.19291429
+    },
+    {
+      "month": "2026-12",
+      "group": "Residual waste",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
+      "group": "Food waste",
+      "kg": 0.14577778
+    },
+    {
+      "month": "2026-12",
+      "group": "Recyclables",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
+      "group": "Soft plastics",
+      "kg": 0
     }
   ],
   "recorded": [
@@ -1065,6 +1086,31 @@
     },
     {
       "month": "2026-11",
+      "group": "Batteries",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
+      "group": "Residual waste",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
+      "group": "Food waste",
+      "kg": 0.656
+    },
+    {
+      "month": "2026-12",
+      "group": "Recyclables",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
+      "group": "Soft plastics",
+      "kg": 0
+    },
+    {
+      "month": "2026-12",
       "group": "Batteries",
       "kg": 0
     }
