@@ -1323,5 +1323,10 @@
     "date": "2026-12-02",
     "type": "Food Waste",
     "kg": 0.656
+  },
+  {
+    "date": "2026-12-04",
+    "type": "Soft plastic",
+    "kg": 0.173
   }
 ]

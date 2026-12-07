@@ -490,7 +490,7 @@
     {
       "month": "2026-11",
       "group": "Soft plastics",
-      "kg": 0.19291429
+      "kg": 0.32746984
     },
     {
       "month": "2026-12",
@@ -510,7 +510,7 @@
     {
       "month": "2026-12",
       "group": "Soft plastics",
-      "kg": 0
+      "kg": 0.03844444
     }
   ],
   "recorded": [
@@ -1107,7 +1107,7 @@
     {
       "month": "2026-12",
       "group": "Soft plastics",
-      "kg": 0
+      "kg": 0.173
     },
     {
       "month": "2026-12",
