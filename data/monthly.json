@@ -485,7 +485,7 @@
     {
       "month": "2026-11",
       "group": "Recyclables",
-      "kg": 0.22038095
+      "kg": 4.26438095
     },
     {
       "month": "2026-11",
@@ -500,12 +500,12 @@
     {
       "month": "2026-12",
       "group": "Food waste",
-      "kg": 0.14577778
+      "kg": 1.85877778
     },
     {
       "month": "2026-12",
       "group": "Recyclables",
-      "kg": 0
+      "kg": 2.022
     },
     {
       "month": "2026-12",
@@ -1097,12 +1097,12 @@
     {
       "month": "2026-12",
       "group": "Food waste",
-      "kg": 0.656
+      "kg": 2.369
     },
     {
       "month": "2026-12",
       "group": "Recyclables",
-      "kg": 0
+      "kg": 6.066
     },
     {
       "month": "2026-12",

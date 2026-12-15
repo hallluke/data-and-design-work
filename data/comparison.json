@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "comparisonCompleteThrough": "2026-10",
+    "comparisonCompleteThrough": "2026-11",
     "comparisonExcludedFromCutoff": [
       "Residual waste",
       "Batteries"
     ],
     "projectionMaterial": "Residual waste",
     "projectionLastCollection": "2026-08-16",
-    "projectionThrough": "2026-10-31",
-    "projectionDays": 76,
+    "projectionThrough": "2026-11-30",
+    "projectionDays": 106,
     "historicalIntervals": 5,
     "method": "historical daily accumulation rates; pooled central estimate and observed min/max scenarios; not probability intervals"
   },
   "projectedAdditionalKg": {
-    "low": 1.48519,
-    "central": 2.29793,
-    "high": 3.49189
+    "low": 2.07145,
+    "central": 3.205,
+    "high": 4.87027
   }
 }
